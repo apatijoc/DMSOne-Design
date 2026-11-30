@@ -34,10 +34,10 @@ DSR = `DS/README.md` · FA = `DS/figma-atvezetes.md` · VN = `DS/VALTOZASNAPLO.m
 | Integráció | 12 |
 | Figma-átvezetés | 14 |
 | DS-csomag | 13 |
-| Próba | 33 |
+| Próba | 34 |
 | Kommunikáció | 5 |
 | Dokumentáció | 4 |
-| **Összesen** | **101** |
+| **Összesen** | **102** |
 
 > ⚠️ **Sürgős:** DS-063: a Confluence MVP23 „Bejelentkezés” oldalán (127569636) nyílt belépési adat van. Nincs nyoma annak, hogy valaki jelezte volna.
 
@@ -165,6 +165,7 @@ A próba a referencia-megvalósítás (Apáti József, 2026-11-23). A változás
 | DS-099 | Képernyőtérképek: „Látható műveletek” oszlop minden domain térképébe (`eszkoztar`, DS 1.30): oldalanként a fő művelet és legfeljebb két gyakori; ami nincs benne, a ⋯ mögé kerül | A szabály kész (minta, próba, teszt, ellenőrző); a 13 térkép oszlopa hiányzik | `kimenet/felulet-design-ux-copy/kepernyoterkep/` | Nyitott |
 | DS-100 | Az „Új” gomb tartalma (`uj-menu`, `app-shell`; DS-kérés 2026-11-25): bárhonnan, előzmény nélkül indított fő munka (feladat kiadása, folyamat indítása, dokumentum feltöltése, köteg szkennelése és feltöltése, iktatás); beállítás, sablon, szabály, törzsadat nem; csak jogosult elem, a keresett, de nem jogosult tiltva okkal; legfeljebb 5–6 elem domainenként csoportosítva, a fő munka felül; egy elemnél menü nélkül nyit („Új: <mi>”); kikapcsolt domain eleme nem jelenik meg; (Ollári Ákos) az iktatás egy pont, az irány és a változat az ablakban, iktatónál mellette Csoportos iktatás | Vár: döntőpult-kártya (Kovács Tamás dönt, a domaingazdák szavaznak); a mintába és a próbába csak utána kerül, addig a mostani nyolcpontos iktatási menü marad. A döntés után módosul: az `uj-menu` anatómiája (3 csoport → domaincsoportok), a 2 elfogadási kritérium (az első „Bejövő gyorsiktató” helyett „Bejövő iktatás”, ha a 6. pontot Ollári Ákos elfogadja; az N billentyű sora a 6. ponttól függ), +1 kritérium (Kovács Anna: legfeljebb hat elem, első a Feladat kiadása), UX-074-a (a domainek regisztrálják az elemeket). A felmérés fájlja (`feltaras/felulet-design-ux-copy/felulet-design-ux-copy-uj-gomb-felmeres-2026-11-25.md`) még nincs a fő ágon | `uj-menu, app-shell` | Vár: döntőpult |
 | DS-101 | Ellentmondás: darabszám a szakaszcímben. A `szakaszfejlec` tiltja („Tagok (3)” helyett „Tagok”), a `megjegyzes-szal` („Megjegyzések (26)”) és a `csatolmanyok-resz` („Fájlok (4)”) előírja, elfogadási kritériummal | Döntés kell: kivétel ez a két minta (a darabszám a tartalomról szól, nem a szakaszról), vagy a szám a fül jelvényére / a tartalomba kerül | `szakaszfejlec, megjegyzes-szal, csatolmanyok-resz` | Nyitott |
+| DS-102 | Fejlesztett felület: az avatar menü névkártyája a DS 1.32–1.34 szerint (egész kártya a link, chevron, aláhúzás és linkszín nélkül; külön „Profilom megnyitása” sor nincs) | A képen a név, az e-mail-cím és a chevron alá van húzva (`<a>` alapértelmezett stílusa). Jelezni a fejlesztésnek (Négyes János / a bot), jóváhagyás után | `profil, gombhierarchia` | Nyitott |
 
 ## Kommunikáció
 
