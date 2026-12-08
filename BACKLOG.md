@@ -171,6 +171,8 @@ A próba a referencia-megvalósítás (Apáti József, 2026-11-23). A változás
 | DS-105 | Próba: komponensszintű töréspontok konténer-töréspontra (DS 1.37, U3.5) | 640, 760, 980, 1279, 1320 px és `innerWidth < 960`: a `--container-narrow/medium/wide` (480/640/900) közül a legközelebbire, `@container`-rel | `tema` | Nyitott |
 | DS-106 | Próba: csoportcím a kártya fölött a többi helyen (DS 1.37, `reszletoldal`) | A részletoldal Adatok fülén kész (2026-12-07); a többi kártyán belüli csoportcím (kb. 690 hely) az audit próbahullámával | `reszletoldal, szakaszfejlec` | Nyitott |
 | DS-107 | Teszt: a `szakaszfejlec` AK1 elbukik a próbán | A felhasználói adatlap szakaszai átrendeződtek (Alapadatok, Felhasználó és egység, Szerepkörök, Közvetlen jogok, Iktatókönyvek, Érkeztetőkönyvek, Külső rendszerek, Láthatóság), „Mit lát” nincs. Döntés kell: a minta kritériuma igazodik a próbához, vagy a próba a mintához. A teszt addig nem gyengül | `szakaszfejlec` | Nyitott |
+| DS-108 | Próba: kettőspontos ablakcímek (DS 1.39, `muveleti-urlapablak`, U3.11) | A `CIMKETTOSPONT` 5 helyen jelez (pl. „Irattári átvétel: PH/2/2026”, „Dossziéba: …”): a cím a művelet, a tétel a tárgysorba (`.ap-tgy`) | `muveleti-urlapablak` | Nyitott |
+| DS-109 | Teszt: a `megerosites-visszavonas` AK3 elbukik a próbán | A Visszavonom után az Első lépések „Lépés kész” toastja jelenik meg, így a toast nem tűnik el. A visszavont művelet ne számítson kész lépésnek (az Első lépések próbarésze, Onboard munkamenet) | `megerosites-visszavonas, sugo` | Nyitott |
 
 ## Kommunikáció
 
